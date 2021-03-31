@@ -22,6 +22,7 @@ web.dev 와 게임 개발 스터디. 각 주차별로 2인이 정해진 주제�
 
 - 4주차
   - 게임 제작 및 공유 (2명): 태의, 형준([깃헙](https://github.com/Einere/2048)/[정리](https://www.notion.so/2048-dc7bd0d0a29148dbb8e205e28c43f7b4))
+  - 태의 수박게임 발표자료(https://drive.google.com/file/d/10E_0iWcghTi0ofAjisgFRaMLCQxvAUxH/view?usp=sharing)
 
 - 5주차
   - web.dev 공유 (1명): 연서
