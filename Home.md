@@ -21,7 +21,7 @@ web.dev 와 게임 개발 스터디. 각 주차별로 2인이 정해진 주제�
   - 게임 제작 및 공유 (2명): [연서](https://github.com/TECH-SHARING-STUDY/UI_STUDY/wiki/%EC%9B%B9%EA%B2%8C%EC%9E%84-%EC%A7%84%ED%96%89%EC%83%81%ED%99%A9(%EC%9A%B0%EC%97%B0%EC%84%9C)), [동환](https://github.com/TECH-SHARING-STUDY/UI_STUDY/wiki/%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4-%EC%B1%84%EB%84%90-5-%ED%81%B4%EB%A1%A0-%EC%BD%94%EB%94%A9)
 
 - 4주차
-  - 게임 제작 및 공유 (2명): 태의, 형준
+  - 게임 제작 및 공유 (2명): 태의, 형준([깃헙](https://github.com/Einere/2048)/[정리](https://www.notion.so/2048-dc7bd0d0a29148dbb8e205e28c43f7b4))
 
 - 5주차
   - web.dev 공유 (1명): 연서
