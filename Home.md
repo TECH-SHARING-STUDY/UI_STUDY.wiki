@@ -25,7 +25,7 @@ web.dev 와 게임 개발 스터디. 각 주차별로 2인이 정해진 주제�
   - 태의 수박게임 발표자료(https://drive.google.com/file/d/10E_0iWcghTi0ofAjisgFRaMLCQxvAUxH/view?usp=sharing)
 
 - 5주차
-  - web.dev 공유 (1명): 연서
+  - web.dev 공유 (1명): [연서](https://www.notion.so/dobbisnotfree/cache-network-reliability-38ffe85c370446d79941e7e10a1f8fef)
   - 게임 제작 및 공유 (1명): 태현
 
 - 6주차
