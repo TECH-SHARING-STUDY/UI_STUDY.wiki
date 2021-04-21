@@ -29,7 +29,7 @@ web.dev 와 게임 개발 스터디. 각 주차별로 2인이 정해진 주제�
   - 게임 제작 및 공유 (1명): 태현
 
 - 6주차
-  - web.dev 공유 (1명): 형준
+  - web.dev 공유 (1명): [형준](https://www.notion.so/PWA-7787faafb4934962b2e56b54490ac38d)
   - 게임 제작 및 공유 (1명): 상협([깃헙](https://github.com/hyupee/jump-game))
 
 - 7주차
