@@ -33,7 +33,7 @@ web.dev 와 게임 개발 스터디. 각 주차별로 2인이 정해진 주제�
   - 게임 제작 및 공유 (1명): 상협([깃헙](https://github.com/hyupee/jump-game))
 
 - 7주차
-  - web.dev 공유 (1명): 수정
+  - web.dev 공유 (1명): [수정_초급 보안 교실](https://docs.google.com/presentation/d/1IrhPxvJlHAH7TWp97feH8plA6m77ZbQn3jFLochTAX0/edit#slide=id.p)
   - 게임 제작 및 공유 (1명): 희라
 
 - 8주차
