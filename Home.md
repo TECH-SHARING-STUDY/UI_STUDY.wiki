@@ -40,6 +40,8 @@ web.dev 와 게임 개발 스터디. 각 주차별로 2인이 정해진 주제�
 - 8주차
   - web.dev 공유 (1명): 태의
   - 게임 제작 및 공유 (1명): 혁우
+    - [좌충우돌 초간단 물리 시뮬레이션 만들기(슬라이드)](https://docs.google.com/presentation/d/1paLqtjC_SfeFIPEvtxsMX76m22aK0SEEQdXOyhshxHQ/edit?usp=sharing)
+    - [물리 시뮬레이션](https://physics-simulations.alexkwon.io/index.html)
 
 - 9주차
   - web.dev 공유 (1명): 동환
