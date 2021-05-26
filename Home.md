@@ -45,6 +45,7 @@ web.dev 와 게임 개발 스터디. 각 주차별로 2인이 정해진 주제�
 
 - 9주차
   - web.dev 공유 (1명): 동환
+    - [사용자 입력 벨리데이션](https://www.notion.so/atercatus/78478ac9047b4c8c8a9ee9cff457b543)
   - 게임 제작 및 공유 (1명): 수정
 
 
